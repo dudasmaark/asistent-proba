@@ -1,0 +1,8 @@
+:root { color-scheme: light; --accent: #1f5f4a; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #1c1c1c; background: #fafaf7; }
+header, footer { display: flex; gap: 16px; justify-content: space-between; padding: 16px; }
+main { max-width: 640px; margin: 0 auto; padding: 16px; }
+.produs { padding: 16px; border: 1px solid #ddd; border-radius: 8px; background: #fff; }
+.poza { width: 120px; height: 120px; border-radius: 8px; background: #cfe3db; }
+.pret { font-weight: 700; }
+.buton { display: inline-block; padding: 10px 16px; border-radius: 8px; color: #fff; background: var(--accent); text-decoration: none; }
